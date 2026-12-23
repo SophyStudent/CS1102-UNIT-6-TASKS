@@ -1,0 +1,9 @@
+out/
+*.class
+*.jar
+tasks.csv
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
